@@ -13,15 +13,10 @@ en ligne) : disponible à la demi-journée
 * Ecran et câble
 * Hamac
 
-### A garder à l'esprit:
 
-* L'outil devra pouvoir s'interfacer avec le futur site par la suite.
-* Charte graphique sera définie plus tard dans l’année.
-* Prévoir que l'appli soit applicable dans le cadre d'une boutique éphémère (réservation de créneaux pour les exposants).
-* L’application devra être pensée pour pouvoir évoluer facilement par la suite (code propre + structure BDD pertinente).
+## FRONT
 
-
-## Usager de l’espace:
+### Usager de l’espace:
 * Réserver poste de travail et matériel (casque, hamac, etc).
 * Combien de places => nombre par défaut, modifé si besoin par demi-journée en back.
 * Fermé de 13h à 14h.
@@ -29,11 +24,22 @@ en ligne) : disponible à la demi-journée
 * Pour l’instant, le paiement en ligne ne sera pas possible.
 * Gérer les habitués : vient tous les lundis et tous les mardis AM (un peu comme dans google calendar).
 
-## Membres de la MDA:
+## BACK
+
+### Membres de la MDA:
 * Une personne de la MDA notifiée par mail des réservations.
 * Profil utilisateur avec avatar qui s'affiche sur les résas.
 
-## Admin:
+### Admin:
 * un accès pour visualiser/gérer les réservations.
 * gestion des sommes dûes par chacun.
 
+
+## AUTRES
+
+### A garder à l'esprit:
+
+* L'outil devra pouvoir s'interfacer avec le futur site par la suite.
+* Charte graphique sera définie plus tard dans l’année.
+* Prévoir que l'appli soit applicable dans le cadre d'une boutique éphémère (réservation de créneaux pour les exposants).
+* L’application devra être pensée pour pouvoir évoluer facilement par la suite (code propre + structure BDD pertinente).
