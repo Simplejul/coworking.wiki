@@ -1,6 +1,7 @@
-# Welcome to the coworking wiki!
-
-### Eléments disponibles à la réservation sur le module
+# Welcome to the coworking wiki!  
+  
+  
+## Eléments disponibles à la réservation sur le module
 
 ##### Bureau / Espace de travail :
 * 1 bureau individuel fermé : disponible à la demi-journée
