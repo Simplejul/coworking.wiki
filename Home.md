@@ -44,3 +44,15 @@ en ligne) : disponible à la demi-journée
 * Charte graphique sera définie plus tard dans l’année.
 * Prévoir que l'appli soit applicable dans le cadre d'une boutique éphémère (réservation de créneaux pour les exposants).
 * L’application devra être pensée pour pouvoir évoluer facilement par la suite (code propre + structure BDD pertinente).
+
+### Les livrables
+
+*    Cahier des charges
+*    Documents de conception/modélisation
+*    Wireframes
+*    Script de création de BDD + jeux de données
+*    Cahier de tests unitaires
+*    Kanban
+*    Journal de bord
+*    Version en ligne
+*    Repo github
